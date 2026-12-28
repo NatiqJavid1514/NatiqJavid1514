@@ -1,11 +1,10 @@
 <div align="center">
 
-<a href="https://kirokazepixel.tumblr.com/post/723934550032564224/late-sleep"><img src="https://44.media.tumblr.com/677428305a191be6292b953c224eaa14/2b8f60ec92192a15-be/s640x960_f1/adb52fdbf98227ac479c6d313dbaf829b8cfa678.gif" width="100%" alt="Pixel art of a person asleep at a computer desk, by Kirokaze" /></a>
-<br/>
-<sub>Art: <a href="https://kirokazepixel.tumblr.com/post/723934550032564224/late-sleep">Late sleep by Kirokaze</a></sub>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=750&height=60&lines=Hi!+I'm+Natiq+Javid+%F0%9F%91%8B;Learning+Data+Science+and+AI%2FML" alt="Hi, I'm Natiq Javid. Learning Data Science and AI/ML" />
+
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=750&height=60&lines=Hi!+I'm+Natiq+Javid+%F0%9F%91%8B;Learning+Data+Science+and+AI%2FML" alt="Hi, I'm Natiq Javid. Learning Data Science and AI/ML" />
+<img src="https://media1.tenor.com/m/_xLQrMsEfNYAAAAC/scriptkitty-coder-cat.gif" width="500" alt="Black cat coding on a laptop" />
 
 <br/>
 
@@ -18,10 +17,6 @@
 ---
 
 ## 🐱 About Me
-
-<div align="center">
-<img src="https://media1.tenor.com/m/_xLQrMsEfNYAAAAC/scriptkitty-coder-cat.gif" width="250" alt="Black cat coding on a laptop" />
-</div>
 
 I'm learning data science and machine learning, and practising DSA alongside it. I enjoy turning data into something useful.
 
