@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E4429,50:006D32,100:26A641&height=200&section=header&text=PLAYER%201%20READY&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=38" width="100%" alt="Player 1 ready" />
+<img src="./header.svg" width="100%" alt="Eat. Train. Overfit. Repeat." />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=750&height=60&lines=Hi!+I'm+Natiq+Javid+%F0%9F%91%8B;Learning+Data+Science+and+AI%2FML;Training+models%2C+not+my+sleep+schedule;Segfault+survivor;Arguing+with+binary+trees" alt="Hi, I'm Natiq Javid. Learning Data Science and AI/ML" />
 
@@ -123,6 +123,6 @@ If it has data, I'll train on it. If it has a time limit, I'll beat it. *Eventua
 <a href="https://www.linkedin.com/in/natiq-javid-004b8637b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/natiq__.javaid/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=140&section=footer&text=INSERT%20COIN%20TO%20CONTINUE&fontSize=26&fontColor=00FF41&animation=twinkling&fontAlignY=68" width="100%" alt="footer"/>
+<img src="./footer.svg" width="100%" alt="BRB, still training..." />
 
 </div>
