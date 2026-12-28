@@ -62,6 +62,21 @@ If it has data, I'll train on it. If it has a time limit, I'll beat it. *Eventua
 
 ---
 
+## 🕹️ `> ls ./unlocked_levels`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LEVEL_01-RadAssistant_AI-00FF41?style=for-the-badge&labelColor=0D1117" height="42" alt="Level 01: RadAssistant AI" />
+
+<img src="https://img.shields.io/badge/LEVEL_02-LOCKED-FF00E5?style=for-the-badge&labelColor=0D1117" alt="Level 02: locked" />
+<img src="https://img.shields.io/badge/LEVEL_03-LOCKED-00F0FF?style=for-the-badge&labelColor=0D1117" alt="Level 03: locked" />
+
+**🔓 New levels unlock: February 2027**
+
+</div>
+
+---
+
 ## 📊 `> ./stats --player=natiqjavid1514`
 
 <div align="center">
