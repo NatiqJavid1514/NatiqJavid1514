@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://media1.tenor.com/m/_xLQrMsEfNYAAAAC/scriptkitty-coder-cat.gif" width="500" alt="Black cat coding on a laptop" />
+<img src="https://media1.tenor.com/m/_xLQrMsEfNYAAAAC/scriptkitty-coder-cat.gif" width="750" alt="Black cat coding on a laptop" />
 
 <br/>
 
