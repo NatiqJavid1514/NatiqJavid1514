@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Eat. Train. Overfit. Repeat." />
+<img src="./header.png" width="100%" alt="Eat. Train. Overfit. Repeat." />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=750&height=60&lines=Hi!+I'm+Natiq+Javid+%F0%9F%91%8B;Learning+Data+Science+and+AI%2FML;Training+models%2C+not+my+sleep+schedule;Segfault+survivor;Arguing+with+binary+trees" alt="Hi, I'm Natiq Javid. Learning Data Science and AI/ML" />
 
@@ -96,8 +97,6 @@ If it has data, I'll train on it. If it has a time limit, I'll beat it. *Eventua
 
 <img src="https://www.gitskins.com/api/section/heatmap?username=natiqjavid1514&theme=github-dark&mode=dark" alt="Contribution heatmap" />
 
-<img src="https://raw.githubusercontent.com/natiqjavid1514/natiqjavid1514/output/snake.svg" width="100%" alt="Snake eating my contributions" />
-
 </div>
 
 ---
@@ -123,6 +122,6 @@ If it has data, I'll train on it. If it has a time limit, I'll beat it. *Eventua
 <a href="https://www.linkedin.com/in/natiq-javid-004b8637b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/natiq__.javaid/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
-<img src="./footer.svg" width="100%" alt="BRB, still training..." />
+<img src="./footer.png" width="100%" alt="BRB, still training..." />
 
 </div>
