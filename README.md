@@ -16,9 +16,15 @@
 
 ---
 
-## 🐱 About Me
+## About Me
 
-I'm learning data science and machine learning, and practising DSA alongside it. I enjoy turning data into something useful.
+I teach machines to think, then go argue with a binary tree for fun.
+
+- 🤖 **AI/ML:** my models learn from their mistakes. I'm told I should try it too.
+- 🧩 **DSA:** brute force first, regret later, optimise by 3 AM.
+- ⚡ **Current status:** overfitting on caffeine, underfitting on sleep.
+
+If it has data, I'll train on it. If it has a time limit, I'll beat it. *Eventually.*
 
 ## ⚔️ `> cat inventory.txt`
 
