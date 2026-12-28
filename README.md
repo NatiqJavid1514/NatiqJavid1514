@@ -2,7 +2,7 @@
 
 <img src="./header_fixed.gif" width="100%" alt="Eat. Train. Overfit. Repeat." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=750&height=60&lines=Hi!+I'm+Natiq+Javid+%F0%9F%91%8B;Learning+Data+Science+and+AI%2FML;Training+models%2C+not+my+sleep+schedule;Segfault+survivor;Arguing+with+binary+trees" alt="Hi, I'm Natiq Javid. Learning Data Science and AI/ML" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&weight=700&size=32&duration=3000&pause=800&color=552CB7&center=true&vCenter=true&width=850&height=60&lines=Hi!+I'm+Natiq+Javid+%F0%9F%91%8B;Learning+Data+Science+and+AI%2FML;Training+models%2C+not+my+sleep+schedule;Segfault+survivor;Arguing+with+binary+trees" alt="Hi, I'm Natiq Javid" />
 
 <br/>
 
